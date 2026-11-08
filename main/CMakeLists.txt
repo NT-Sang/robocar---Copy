@@ -1,4 +1,3 @@
 idf_component_register(SRCS "robocar.c"
-                    PRIV_REQUIRES spi_flash
                     INCLUDE_DIRS "."
-                    PRIV_REQUIRES esp_timer)
+                    PRIV_REQUIRES esp_timer spi_flash)
